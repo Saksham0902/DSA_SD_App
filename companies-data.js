@@ -11,8 +11,38 @@
    - Bump "checked" (YYYY-MM-DD) on every review, even if nothing changed. */
 window.CO_DATA = {
  "version": 1,
- "checked": "2026-11-09",
+ "checked": "2026-11-16",
  "sources": {
+  "ms-hire": [
+   "Microsoft Careers: How we hire (Candidate Code of Conduct)",
+   "https://careers.microsoft.com/v2/global/en/hiring-tips.html",
+   "seen 16 Nov 2026",
+   "official"
+  ],
+  "adobe-ai": [
+   "Adobe Careers: AI and your hiring experience",
+   "https://careers.adobe.com/us/en/ai-and-your-hiring-experience",
+   "seen 16 Nov 2026",
+   "official"
+  ],
+  "nv-hire": [
+   "NVIDIA Careers: How we hire",
+   "https://www.nvidia.com/en-gb/about-nvidia/careers/how-we-hire",
+   "seen 16 Nov 2026",
+   "official"
+  ],
+  "fp-g": [
+   "FastPrep: 2026 Google AI coding interview and HackerRank AI OA, experienced hires (compiled candidate reports)",
+   "https://www.fastprep.io/experience/2026-google-ai-coding-interview-and-hackerrank-ai-oa-experienced-hires-2-experie-2eenhktw1m",
+   "13 Nov 2026",
+   "guide"
+  ],
+  "aici-g": [
+   "AI Coding Interview: Google candidate reports (summarises LeetCode and Reddit posts)",
+   "https://aicodinginterview.com/interviews/google/",
+   "2026",
+   "guide"
+  ],
   "hr-oct26": [
    "HackerRank Support: October 2026 release notes",
    "https://support.hackerrank.com/articles/9093711123-october-2026-release-notes",
@@ -274,6 +304,22 @@ window.CO_DATA = {
  },
  "trends": [
   {
+   "id": "t-official-rules",
+   "d": "2026",
+   "sort": "2026-11-01",
+   "added": "2026-11-16",
+   "tag": "policy",
+   "st": "official",
+   "t": "More companies now publish AI rules for candidates",
+   "x": "Microsoft, Adobe and NVIDIA careers pages now say what candidates may do with AI, joining LinkedIn, American Express and Anthropic. All allow AI for preparation. Microsoft and Adobe forbid outside help or AI tools in interviews unless you are told you can use them. NVIDIA says using unapproved tools such as ChatGPT means disqualification.",
+   "src": [
+    "ms-hire",
+    "adobe-ai",
+    "nv-hire",
+    "li-ai"
+   ]
+  },
+  {
    "id": "t-hr-oct26",
    "d": "2026-10-28",
    "added": "2026-11-09",
@@ -474,6 +520,18 @@ window.CO_DATA = {
    "where": "Bengaluru, Hyderabad, Gurugram, Pune",
    "updates": [
     {
+     "d": "2026-11",
+     "added": "2026-11-16",
+     "tag": "ai",
+     "st": "guide",
+     "t": "Candidate reports: AI chat in some L4 and L5 rounds",
+     "x": "Prep sites collecting candidate posts describe October 2026 rounds with a built-in AI chat: an L5 phone screen where the candidate debugged and extended a codebase, and an onsite for a mid-level role. Earlier in 2026, a job-switching candidate took Google's early-career HackerRank test, where an AI assistant was available for one of two problems. Other loops, including an L4 loop running into December, had no AI round. No locations in India were given, and Google has not confirmed these details.",
+     "src": [
+      "aici-g",
+      "fp-g"
+     ]
+    },
+    {
      "d": "2026-10-20",
      "tag": "ai",
      "st": "news",
@@ -543,7 +601,7 @@ window.CO_DATA = {
    "mono": "Ms",
    "stance": "some",
    "stanceLabel": "Some teams allow AI",
-   "summary": "India SDE-2 loops: a Codility test, then DSA, low-level design, high-level design and a hiring-manager (\"As Appropriate\") round. Candidates report some teams now let you use AI in a design round, and AI teams ask about LLM systems.",
+   "summary": "India SDE-2 loops: a Codility test, then DSA, low-level design, high-level design and a hiring-manager (\"As Appropriate\") round. Microsoft's official rule is no outside help unless explicitly permitted. Candidates report some teams now let you use AI in a design round, and AI teams ask about LLM systems.",
    "loop": [
     [
      "Online test",
@@ -569,6 +627,18 @@ window.CO_DATA = {
    "levels": "SDE-2 is L61 or L62",
    "where": "Hyderabad, Bengaluru, Noida",
    "updates": [
+    {
+     "d": "2026",
+     "sort": "2026-11-01",
+     "added": "2026-11-16",
+     "tag": "policy",
+     "st": "official",
+     "t": "Official: no outside help unless explicitly permitted",
+     "x": "Microsoft's careers site has a candidate code of conduct. You may use AI tools to prepare, but in assessments and interviews you should show your own skills without outside help unless you are explicitly told you can. Interviews may be by phone, on Teams or in person.",
+     "src": [
+      "ms-hire"
+     ]
+    },
     {
      "d": "2026",
      "sort": "2026-08-01",
@@ -815,9 +885,9 @@ window.CO_DATA = {
    "id": "adobe",
    "name": "Adobe",
    "mono": "Ad",
-   "stance": "none",
-   "stanceLabel": "No public AI policy",
-   "summary": "India MTS-2 loops are DSA-heavy: two DSA rounds, then hiring-manager and director rounds that add design. Some teams reportedly use open repository work instead of pure DSA.",
+   "stance": "ask",
+   "stanceLabel": "Only if invited",
+   "summary": "Adobe asks candidates not to use AI recording, scribing or prompting tools in hiring conversations unless invited. India MTS-2 loops are DSA-heavy: two DSA rounds, then hiring-manager and director rounds that add design. Some teams reportedly use open repository work instead of pure DSA.",
    "loop": [
     [
      "Recruiter call",
@@ -839,6 +909,18 @@ window.CO_DATA = {
    "levels": "MTS-2 is roughly SDE-2",
    "where": "Noida, Bengaluru",
    "updates": [
+    {
+     "d": "2026",
+     "sort": "2026-11-01",
+     "added": "2026-11-16",
+     "tag": "policy",
+     "st": "official",
+     "t": "Official AI guidance for candidates",
+     "x": "Adobe's careers site says not to use AI recording, live scribing or conversation prompting tools during hiring conversations unless you are invited to. AI is fine for preparing and editing, and Adobe asks you to show how you have used AI in your work, not just list it.",
+     "src": [
+      "adobe-ai"
+     ]
+    },
     {
      "d": "2026-04-22",
      "tag": "process",
@@ -879,7 +961,7 @@ window.CO_DATA = {
      "sd-lld.html"
     ]
    ],
-   "watch": "No public AI policy found. Ask whether AI is allowed, and assume it is not."
+   "watch": "Assume AI is not allowed unless your invitation says so, and have a real example of how you use AI at work."
   },
   {
    "id": "walmart",
@@ -948,9 +1030,9 @@ window.CO_DATA = {
    "id": "nvidia",
    "name": "NVIDIA",
    "mono": "Nv",
-   "stance": "none",
-   "stanceLabel": "No public AI policy",
-   "summary": "India loops lean on C and C++, operating systems, concurrency and DSA, with project deep-dives and a manager round. The process can take about two months.",
+   "stance": "banned",
+   "stanceLabel": "AI not allowed",
+   "summary": "NVIDIA says using unapproved tools such as ChatGPT in an interview means disqualification, and you must do an in-person onsite before an offer. India loops lean on C and C++, operating systems, concurrency and DSA, with project deep-dives and a manager round. The process can take about two months.",
    "loop": [
     [
      "Online test or take-home",
@@ -972,6 +1054,18 @@ window.CO_DATA = {
    "levels": "Varies by team",
    "where": "Pune, Bengaluru, Hyderabad",
    "updates": [
+    {
+     "d": "2026",
+     "sort": "2026-11-01",
+     "added": "2026-11-16",
+     "tag": "policy",
+     "st": "official",
+     "t": "Official: no ChatGPT, and an in-person onsite before any offer",
+     "x": "NVIDIA's how-we-hire page says using unapproved outside tools such as ChatGPT during an interview will disqualify you. Full-time candidates must complete an in-person onsite at an NVIDIA office before an offer. Coding exercises are usually on HackerRank, a whiteboard or a laptop NVIDIA provides.",
+     "src": [
+      "nv-hire"
+     ]
+    },
     {
      "d": "2026",
      "sort": "2026-07-15",
@@ -1002,7 +1096,7 @@ window.CO_DATA = {
      "patterns.html"
     ]
    ],
-   "watch": "No public AI policy found. Revise memory, pointers and threads as well as DSA."
+   "watch": "Expect at least one in-person round, and practise coding on a whiteboard. Revise memory, pointers and threads as well as DSA."
   },
   {
    "id": "meta",
