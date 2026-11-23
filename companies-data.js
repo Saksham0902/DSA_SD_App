@@ -11,8 +11,26 @@
    - Bump "checked" (YYYY-MM-DD) on every review, even if nothing changed. */
 window.CO_DATA = {
  "version": 1,
- "checked": "2026-11-16",
+ "checked": "2026-11-23",
  "sources": {
+  "lc-atl-be2": [
+   "LeetCode: Atlassian Backend Engineer II, remote India, with an AI-enabled coding round",
+   "https://leetcode.com/discuss/post/8585621/atlassian-backend-engineer-ii-interview-uqrkz/",
+   "23 Oct 2026",
+   "candidates"
+  ],
+  "fp-li": [
+   "FastPrep: LinkedIn Coding with AI interview, four experienced-hire reports (compiled candidate reports)",
+   "https://www.fastprep.io/experience/2026-linkedin-ai-coding-interview-coding-with-ai-experienced-swe-and-ai-engineer-1pxi4grq7a",
+   "13 Nov 2026",
+   "guide"
+  ],
+  "cs-agentic": [
+   "PR Newswire: CodeSignal launches agentic coding assessments",
+   "https://www.prnewswire.com/news-releases/codesignal-launches-industry-first-agentic-coding-assessments-for-ai-era-engineering-hiring-302732265.html",
+   "2 Apr 2026",
+   "official"
+  ],
   "ms-hire": [
    "Microsoft Careers: How we hire (Candidate Code of Conduct)",
    "https://careers.microsoft.com/v2/global/en/hiring-tips.html",
@@ -383,6 +401,18 @@ window.CO_DATA = {
     "hr-tests",
     "hr-int",
     "codesignal"
+   ]
+  },
+  {
+   "id": "t-cs-agentic",
+   "d": "2026-04-02",
+   "added": "2026-11-23",
+   "tag": "ai",
+   "st": "official",
+   "t": "CodeSignal adds agentic coding assessments",
+   "x": "Candidates read the requirements, build a working solution with agentic tools such as Claude Code, Cursor or Codex, and then explain their decisions to a human reviewer. CodeSignal has not said which of its customers use this format.",
+   "src": [
+    "cs-agentic"
    ]
   },
   {
@@ -1189,7 +1219,7 @@ window.CO_DATA = {
     ],
     [
      "AI-enabled coding round",
-     "CoderPad with a model picker; the AI cannot edit your code"
+     "CoderPad with a model picker; reports differ on whether the AI can edit your files"
     ],
     [
      "System design",
@@ -1203,6 +1233,17 @@ window.CO_DATA = {
    "levels": "Senior and Staff reports so far",
    "where": "Bengaluru, US",
    "updates": [
+    {
+     "d": "2026-11-13",
+     "added": "2026-11-23",
+     "tag": "ai",
+     "st": "guide",
+     "t": "Four US reports from the Coding with AI round",
+     "x": "A prep site collected four reports posted between late October and mid-November 2026, from mid-level to Staff level in the Bay Area and Bellevue. Problems had three to five parts, and none of the candidates finished every part in time. One Senior Staff candidate said the AI was allowed to write code and edit files directly. Their problem was finding the nearest fire station on a grid, solved with multi-source BFS. No India reports were included.",
+     "src": [
+      "fp-li"
+     ]
+    },
     {
      "d": "2026",
      "sort": "2026-11-01",
@@ -1253,7 +1294,7 @@ window.CO_DATA = {
    "mono": "At",
    "stance": "reported",
    "stanceLabel": "AI agent round reported",
-   "summary": "Recent candidates report a repository-based coding round with HackerRank's built-in AI agent, alongside Atlassian's values interview.",
+   "summary": "Recent candidates report a repository-based coding round with an AI assistant, alongside Atlassian's values interview. An October 2026 report shows this round in an experienced-hire loop in India.",
    "loop": [
     [
      "Online test or coding screen",
@@ -1279,6 +1320,17 @@ window.CO_DATA = {
    "levels": "Varies",
    "where": "Bengaluru, Sydney, US",
    "updates": [
+    {
+     "d": "2026-10-23",
+     "added": "2026-11-23",
+     "tag": "ai",
+     "st": "candidates",
+     "t": "AI-enabled coding round in a Backend Engineer II loop (remote, India)",
+     "x": "A candidate with about three years of experience had a 45-minute screen (a rate limiter in code, then its system design), a one-hour DSA round, and a one-hour AI-enabled coding round. In that round they added view tracking and metrics APIs to a MERN booking app. The interviewer questioned every piece of code they accepted from the AI, and that round decided the rejection.",
+     "src": [
+      "lc-atl-be2"
+     ]
+    },
     {
      "d": "2026-08-26",
      "tag": "ai",
@@ -1309,7 +1361,7 @@ window.CO_DATA = {
      "ai-round.html#validate"
     ]
    ],
-   "watch": "Whether the AI round applies to experienced hires in India. Ask your recruiter."
+   "watch": "Be ready to explain every line the AI writes for you. Ask your recruiter which rounds use AI."
   },
   {
    "id": "uber",
