@@ -11,8 +11,32 @@
    - Bump "checked" (YYYY-MM-DD) on every review, even if nothing changed. */
 window.CO_DATA = {
  "version": 1,
- "checked": "2026-11-23",
+ "checked": "2026-11-30",
  "sources": {
+  "lc-amz-sde2-oct": [
+   "LeetCode: Amazon SDE II loop, with a question on using GenAI at work",
+   "https://leetcode.com/discuss/post/8584003/amazon-sde-ii-interview-experience-by-an-1617",
+   "22 Oct 2026",
+   "candidates"
+  ],
+  "ph-ms-sde2": [
+   "PracHub: Microsoft SDE-2 loop with an AI-assisted design round (candidate report)",
+   "https://prachub.com/interview-experiences/microsoft-software-engineer-interview-experience-sde-2-loop-with-an-ai-assisted-design-round-and-a-linux-cp-deep-dive",
+   "24 Sep 2026",
+   "guide"
+  ],
+  "lc-wmt-staff": [
+   "LeetCode: Senior and Staff interview experiences, including Walmart",
+   "https://leetcode.com/discuss/post/8428653/prep-and-interview-exp-for-seniorstaff-l-ki4x/",
+   "2026",
+   "candidates"
+  ],
+  "lc-gs-assoc": [
+   "LeetCode: Goldman Sachs Associate interview experience",
+   "https://leetcode.com/discuss/post/8358080/goldman-sachs-associate-interview-experi-yrww/",
+   "2026",
+   "candidates"
+  ],
   "lc-atl-be2": [
    "LeetCode: Atlassian Backend Engineer II, remote India, with an AI-enabled coding round",
    "https://leetcode.com/discuss/post/8585621/atlassian-backend-engineer-ii-interview-uqrkz/",
@@ -670,6 +694,17 @@ window.CO_DATA = {
      ]
     },
     {
+     "d": "2026-09-24",
+     "added": "2026-11-30",
+     "tag": "ai",
+     "st": "guide",
+     "t": "Another SDE-2 loop with AI required in a design round",
+     "x": "A prep site posted a September 2026 report. In one round the candidate designed a Windows app notification system, and AI assistance was allowed and required. The interviewer judged how they wrote and refined prompts and checked the output. Other rounds were coding, a proximity-search design, implementing the Linux cp command with OS and C++ questions, and a behavioural round. No location was given.",
+     "src": [
+      "ph-ms-sde2"
+     ]
+    },
+    {
      "d": "2026",
      "sort": "2026-08-01",
      "tag": "ai",
@@ -756,6 +791,17 @@ window.CO_DATA = {
    "levels": "SDE-2 is L5",
    "where": "Bengaluru, Hyderabad, Chennai",
    "updates": [
+    {
+     "d": "2026-10-22",
+     "added": "2026-11-30",
+     "tag": "ai",
+     "st": "candidates",
+     "t": "SDE II loop: a GenAI question in the design round",
+     "x": "A candidate posted a four-round loop: system design (an examination system, SOLID) with a question on how they use generative AI in their engineering work, two DSA rounds including the Bar Raiser, and a hiring-manager round on high-level design. Leadership Principles came up in every round. The post does not mention an AI tool in any round, and the candidate did not clear it. No location was given.",
+     "src": [
+      "lc-amz-sde2-oct"
+     ]
+    },
     {
      "d": "2026-10-09",
      "tag": "process",
@@ -1025,6 +1071,18 @@ window.CO_DATA = {
    "levels": "Software Engineer III is roughly SDE-2",
    "where": "Bengaluru, Chennai",
    "updates": [
+    {
+     "d": "2026",
+     "sort": "2026-08-01",
+     "added": "2026-11-30",
+     "tag": "ai",
+     "st": "candidates",
+     "t": "Staff loop had a round on AI use",
+     "x": "A candidate with more than eight years of experience described two Walmart loops. The Senior Engineer loop had a HackerRank test (two medium problems plus Java theory), DSA, LLD and system design, with no AI round. The Staff Engineer loop had DSA, LLD (an access-control layer), system design (a collaborative editor), and a final round whose first 30 minutes covered their AI tool use and an AI project. They received the Staff offer. No location was given.",
+     "src": [
+      "lc-wmt-staff"
+     ]
+    },
     {
      "d": "2025-08-13",
      "tag": "ai",
@@ -1473,6 +1531,18 @@ window.CO_DATA = {
      "x": "An accepted candidate described a HackerRank test, a recorded behavioural questionnaire, then a superday of two 45-minute interviews.",
      "src": [
       "gd-gs"
+     ]
+    },
+    {
+     "d": "2026",
+     "sort": "2026-07-01",
+     "added": "2026-11-30",
+     "tag": "process",
+     "st": "candidates",
+     "t": "Associate loop: CoderPad, a three-round superday, then the hiring manager",
+     "x": "A candidate described a CoderPad round (Word Ladder and a sliding-window problem), then a superday of DSA, engineering practices (caching, Kafka, database scaling) and a ride-booking design. The hiring manager asked about AI work on their resume. No AI tool was mentioned in any round. Offer received.",
+     "src": [
+      "lc-gs-assoc"
      ]
     },
     {
