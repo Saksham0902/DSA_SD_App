@@ -11,8 +11,56 @@
    - Bump "checked" (YYYY-MM-DD) on every review, even if nothing changed. */
 window.CO_DATA = {
  "version": 1,
- "checked": "2026-11-30",
+ "checked": "2026-12-07",
  "sources": {
+  "fp-ms-dec": [
+   "FastPrep: Microsoft Software Engineer II / Senior, Agentic Security, Redmond, with an AI fluency screen (candidate report)",
+   "https://www.fastprep.io/experience/microsoft-interviews-2026-238zjhb6p7",
+   "5 Dec 2026",
+   "guide"
+  ],
+  "ph-gs-sd": [
+   "PracHub: Goldman Sachs superday with AI-assisted debugging (candidate report via Interview Query)",
+   "https://prachub.com/interview-experiences/superday-binary-search-and-ai-assisted-debugging-36414",
+   "3 Dec 2026",
+   "guide"
+  ],
+  "tt-warp": [
+   "Tech Times: Warp replaces take-home tests with live AI exercises",
+   "https://www.techtimes.co.uk/warp-replaces-take-home-tests-ai-exercises-1810648",
+   "2 Dec 2026",
+   "news"
+  ],
+  "lc-g-l4-nov": [
+   "LeetCode: Google L4 Software Engineer, India, 2026",
+   "https://leetcode.com/discuss/post/8630002",
+   "30 Nov 2026",
+   "candidates"
+  ],
+  "lc-li-ic2": [
+   "LeetCode: LinkedIn IC2 (Apps) interview experience, with an AI coding round",
+   "https://leetcode.com/discuss/post/8617718/linkedin-ic2-apps-interview-experience-b-ascs/",
+   "19 Nov 2026",
+   "candidates"
+  ],
+  "lc-amz-sde2-nov": [
+   "LeetCode: Amazon SDE-2, five rounds, offered SysDE-2",
+   "https://leetcode.com/discuss/post/8612260/amazon-sde-2-interview-experience-5-roun-chz3/",
+   "14 Nov 2026",
+   "candidates"
+  ],
+  "lc-atl-p40": [
+   "LeetCode: Atlassian AI-enabled coding round (Spring Boot, H2, PIN validation)",
+   "https://leetcode.com/discuss/post/8594978/atlassian-ai-enabled-coding-round-spring-sma9/",
+   "30 Oct 2026",
+   "candidates"
+  ],
+  "lc-g-l3-aif": [
+   "LeetCode: \"Google SWE L3 AI Fluency round, what to expect?\" (candidate question)",
+   "https://leetcode.com/discuss/post/8567411/google-swe-l3-ai-fluency-round-what-to-e-whzz/",
+   "11 Oct 2026",
+   "candidates"
+  ],
   "lc-amz-sde2-oct": [
    "LeetCode: Amazon SDE II loop, with a question on using GenAI at work",
    "https://leetcode.com/discuss/post/8584003/amazon-sde-ii-interview-experience-by-an-1617",
@@ -346,6 +394,18 @@ window.CO_DATA = {
  },
  "trends": [
   {
+   "id": "t-warp",
+   "d": "2026-12-02",
+   "added": "2026-12-07",
+   "tag": "process",
+   "st": "news",
+   "t": "Another company swaps take-home tests for live AI exercises",
+   "x": "Warp, a New York payroll and compliance startup, dropped take-home tests on 28 November because applicants were sending in near-identical AI-written work. Engineers now do a 75-minute live exercise with AI that looks at planning, system design and how they write prompts, and most final interviews are in person. Warp is a small company, but this follows the same pattern as the larger employers on this page.",
+   "src": [
+    "tt-warp"
+   ]
+  },
+  {
    "id": "t-official-rules",
    "d": "2026",
    "sort": "2026-11-01",
@@ -547,7 +607,7 @@ window.CO_DATA = {
    "mono": "Go",
    "stance": "pilot",
    "stanceLabel": "AI round in pilot (US)",
-   "summary": "In India the loop is still classic DSA. In the US, Google is piloting a code-comprehension round where you can use Gemini, and it now requires AI fluency for software engineering roles.",
+   "summary": "In India most reported loops are still classic DSA, though one L3 candidate in October 2026 was told their team adds an AI fluency round. In the US, Google is piloting a code-comprehension round where you can use Gemini, and it now requires AI fluency for software engineering roles.",
    "loop": [
     [
      "Phone screen",
@@ -574,6 +634,17 @@ window.CO_DATA = {
    "where": "Bengaluru, Hyderabad, Gurugram, Pune",
    "updates": [
     {
+     "d": "2026-11-30",
+     "added": "2026-12-07",
+     "tag": "process",
+     "st": "candidates",
+     "t": "Bangalore L4 loop: still classic, with two onsite rounds",
+     "x": "A candidate posted a four-round loop: a DSA round on suppressing repeated log messages, a Googleyness round, and two onsite DSA rounds (finding a failing pair of tests with an oracle, and comparing dice outcomes). No AI round was mentioned. They were rejected and told they could reapply after a year.",
+     "src": [
+      "lc-g-l4-nov"
+     ]
+    },
+    {
      "d": "2026-11",
      "added": "2026-11-16",
      "tag": "ai",
@@ -594,6 +665,17 @@ window.CO_DATA = {
      "src": [
       "lds-g",
       "tt-g"
+     ]
+    },
+    {
+     "d": "2026-10-11",
+     "added": "2026-12-07",
+     "tag": "ai",
+     "st": "candidates",
+     "t": "An India L3 candidate was told to expect an AI fluency round",
+     "x": "A candidate asking about L3 and L4 roles in India said the hiring manager told them their team has an extra AI Fluency round. They did not know whether it would be a discussion of how they use AI or hands-on work with Gemini. The post does not describe the round itself, so this is one team, not confirmation of a wider change.",
+     "src": [
+      "lc-g-l3-aif"
      ]
     },
     {
@@ -681,6 +763,17 @@ window.CO_DATA = {
    "levels": "SDE-2 is L61 or L62",
    "where": "Hyderabad, Bengaluru, Noida",
    "updates": [
+    {
+     "d": "2026-12-03",
+     "added": "2026-12-07",
+     "tag": "ai",
+     "st": "guide",
+     "t": "Redmond screen with an \"AI fluency\" round",
+     "x": "A prep site posted a report from a Software Engineer II or Senior candidate in the Agentic Security organisation in Redmond. The virtual screen had two rounds: distributed systems and design with no AI, then an AI fluency round where AI help was allowed. The onsite was two one-hour interviews, still to come when they posted. No questions were named.",
+     "src": [
+      "fp-ms-dec"
+     ]
+    },
     {
      "d": "2026",
      "sort": "2026-11-01",
@@ -791,6 +884,17 @@ window.CO_DATA = {
    "levels": "SDE-2 is L5",
    "where": "Bengaluru, Hyderabad, Chennai",
    "updates": [
+    {
+     "d": "2026-11-14",
+     "added": "2026-12-07",
+     "tag": "process",
+     "st": "candidates",
+     "t": "SDE-2 loop: an extra LLD round, then a SysDE-2 offer",
+     "x": "A candidate had four rounds: DSA (Dungeon Game), code maintainability (Course Schedule I and II), a hiring-manager HLD round (design Instagram's feed), and a Bar Raiser on DSA. HR then asked for an extra LLD round (a notification system) on CoderPad. After it they were rejected for SDE-2 and offered a SysDE-2 role instead. Leadership Principles came up in every round, and no AI tool was mentioned. No location was given.",
+     "src": [
+      "lc-amz-sde2-nov"
+     ]
+    },
     {
      "d": "2026-10-22",
      "added": "2026-11-30",
@@ -1288,9 +1392,20 @@ window.CO_DATA = {
      ""
     ]
    ],
-   "levels": "Senior and Staff reports so far",
+   "levels": "Reports from IC2 to Staff so far",
    "where": "Bengaluru, US",
    "updates": [
+    {
+     "d": "2026-11-19",
+     "added": "2026-12-07",
+     "tag": "ai",
+     "st": "candidates",
+     "t": "IC2 (Apps) loop with an AI coding round",
+     "x": "A selected candidate described six rounds: a phone screen with resume questions and two DSA problems, a coding round, an AI coding round, a hiring-manager round with a metrics-monitoring design, a technical communication round on a past project, and a calendar-app system design. The AI round was a four-part problem in CoderPad with starter code: extend a social graph to find first- and second-level connections. Their advice: learn the CoderPad setup first, check what the AI writes, and lead it rather than follow it. No location was given.",
+     "src": [
+      "lc-li-ic2"
+     ]
+    },
     {
      "d": "2026-11-13",
      "added": "2026-11-23",
@@ -1378,6 +1493,17 @@ window.CO_DATA = {
    "levels": "Varies",
    "where": "Bengaluru, Sydney, US",
    "updates": [
+    {
+     "d": "2026-10-30",
+     "added": "2026-12-07",
+     "tag": "ai",
+     "st": "candidates",
+     "t": "P40 backend: an AI-enabled round in a Spring Boot repository",
+     "x": "A candidate described a one-hour AI-enabled round on HackerRank for a P40 backend role. They got an existing Java, Spring Boot, H2 and JPA project and had to add validation to a PATCH endpoint that changes a card PIN (four digits, no repeats, leading zeros kept), carry a type change through every layer, and write tests. They said the AI assistant was slow. No location or outcome was given.",
+     "src": [
+      "lc-atl-p40"
+     ]
+    },
     {
      "d": "2026-10-23",
      "added": "2026-11-23",
@@ -1501,7 +1627,7 @@ window.CO_DATA = {
    "mono": "GS",
    "stance": "banned",
    "stanceLabel": "AI not allowed",
-   "summary": "Goldman tells candidates not to use ChatGPT, search engines or other outside help in interviews. Loops start with a HackerRank test, then CoderPad coding and a 'superday' of back-to-back interviews.",
+   "summary": "Goldman tells candidates not to use ChatGPT, search engines or other outside help in interviews. Loops start with a HackerRank test, then CoderPad coding and a 'superday' of back-to-back interviews. One October 2026 report describes a superday round where Goldman provided an AI assistant for debugging; Goldman has not confirmed this.",
    "loop": [
     [
      "HackerRank test",
@@ -1523,6 +1649,17 @@ window.CO_DATA = {
    "levels": "Associate is roughly SDE-2",
    "where": "Bengaluru, Hyderabad",
    "updates": [
+    {
+     "d": "2026-12-03",
+     "added": "2026-12-07",
+     "tag": "ai",
+     "st": "guide",
+     "t": "Report: a superday round with a provided AI assistant",
+     "x": "A prep site posted a Software Engineer report from an October 2026 interview. After an online test (coding and maths) and a HireVue video, the superday had a DSA round needing a binary-search optimisation, and a 45-minute round fixing outlined bugs in an existing codebase with an AI assistant. No level or location was given, and the candidate had not heard back. This does not change Goldman's rule against outside tools: here the assistant was part of the round.",
+     "src": [
+      "ph-gs-sd"
+     ]
+    },
     {
      "d": "2026-10-21",
      "tag": "process",
